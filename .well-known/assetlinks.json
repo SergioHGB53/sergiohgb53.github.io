@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sergiohgb53.juegodetoby",
+    "sha256_cert_fingerprints": ["16:76:81:CF:36:AE:E1:7B:37:8A:B4:72:8F:3C:11:63:A6:F8:11:50:8C:40:20:1D:16:63:C6:E8:06:BA:B7:4C"]
+  }
+}]
